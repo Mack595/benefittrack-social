@@ -41,3 +41,6 @@ formats: R = animated reel, C = carousel, S = still image. Stay inside `CONTENT.
 25. January: new plan year, new limits, a fresh start (S)
 26. Mid-year resets (e.g. June 30 vision example) (R)
 27. Open enrolment / renewal season prep (C)
+
+## Partners
+28. Built to partner with benefits advisors, third-party administrators and employers (R)
