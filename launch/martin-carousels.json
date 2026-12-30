@@ -22,7 +22,8 @@
    "Award card: winner of the year, dave, used $2,070, left $0, thanked his email.",
    "2027 nominations are open: DM us the word AWARD, tell us which award you won and we'll help you lose it in 2027. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b354256efeef029ca2c43eb"
  },
  {
   "date": "2027-01-01",
@@ -47,7 +48,8 @@
    "Sticky note for December: \"hi do you have ANYTHING before the 31st\", they do not.",
    "Sticky note: skip all that, let us remind you. DM us the word REMIND and we'll remind you in March while there are still spots. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b3542571ce30ac4b7056822"
  },
  {
   "date": "2027-01-02",
