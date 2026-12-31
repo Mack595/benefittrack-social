@@ -74,7 +74,8 @@
    "The final score: left behind in 2027, $0. Left behind in 2026: you never checked.",
    "This can still come true: DM us the word FUTURE and we'll message you in April, that's chapter two. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b3693d6897ea29066310455"
  },
  {
   "date": "2027-01-04",
@@ -99,7 +100,8 @@
    "Receipt: remember saying \"i'll claim it later\", it's later.",
    "Receipt: find your deadline before it finds you. DM us the word RECEIPT and we'll send you the exact message to ask HR for your deadline. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b3693d65871fb99d5fcf39c"
  },
  {
   "date": "2027-01-05",
