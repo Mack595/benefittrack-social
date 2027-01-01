@@ -126,7 +126,8 @@
    "The interview: one question, what's your massage limit in dollars? no looking.",
    "Apply in one word: DM us APPLY, martin reads every application and he'll find one thing in your plan with you. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b37e5504ded4d9c9110b3d6"
  },
  {
   "date": "2027-01-06",
@@ -151,7 +152,8 @@
    "So what did you get for it? A sample table with massage, glasses and physio as question marks and dentist: ok, that one. Can't fill it in?",
    "You're already paying for it, get something back. DM us the word STUB and we'll send you 8 things that line might already pay for. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b37e5507dc5efb273596304"
  },
  {
   "date": "2027-01-07",
