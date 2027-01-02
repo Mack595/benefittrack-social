@@ -178,7 +178,8 @@
    "Five-star review from a massage table: finally, someone who didn't wait for december.",
    "Fix your reviews: DM us the word STARS, tell us who gave you 1 star and we'll send you the word to search in your booklet. BenefitTrack, free for employees."
   ],
-  "status": "waiting"
+  "status": "scheduled",
+  "buffer_post_id": "6b393293392b2fb2d3679855"
  },
  {
   "date": "2027-01-08",
